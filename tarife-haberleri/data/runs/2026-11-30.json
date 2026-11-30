@@ -1,0 +1,2309 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T18:21:54+00:00",
+ "sources": [
+  {
+   "id": "wto-news",
+   "economy": "Uluslararası",
+   "name": "WTO – Son haberler",
+   "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 4,
+   "sample": [
+    {
+     "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
+     "link": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
+     "date": "Tue, 24 Nov 2026 00:00:00 GMT",
+     "summary": "At a meeting of the Dispute Settlement Body (DSB) on 24 November, members considered a request from Brazil for the establishment of a dispute panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under Section 301 of the US Trad"
+    },
+    {
+     "title": "Members briefed on food export restrictions history, safeguard mechanism",
+     "link": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
+     "date": "Mon, 23 Nov 2026 00:00:00 GMT",
+     "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was the latest in a series of thematic briefings by the WTO Secreta"
+    },
+    {
+     "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
+     "link": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
+     "date": "Mon, 23 Nov 2026 00:00:00 GMT",
+     "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report on G20 trade measures. At the same time, G20 economies, represe"
+    },
+    {
+     "title": "EU launches safeguard investigation into certain composite input materials",
+     "link": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm",
+     "date": "Mon, 23 Nov 2026 00:00:00 GMT",
+     "summary": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials."
+    }
+   ]
+  },
+  {
+   "id": "wco-news",
+   "economy": "Uluslararası",
+   "name": "WCO – Haber odası",
+   "url": "https://www.wcoomd.org/en/media/newsroom.aspx",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 107,
+   "sample": [
+    {
+     "title": "World Customs Organization",
+     "link": "https://www.wcoomd.org/en.aspx",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "WCO in brief",
+     "link": "https://www.wcoomd.org/en/about-us/what-is-the-wco.aspx",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Discover the WCO",
+     "link": "https://www.wcoomd.org/en/about-us/what-is-the-wco/discover-the-wco.aspx",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Strategic Plan and Goals",
+     "link": "https://www.wcoomd.org/en/about-us/what-is-the-wco/strategic-plan.aspx",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Annual Reports",
+     "link": "https://www.wcoomd.org/en/about-us/what-is-the-wco/annual-reports.aspx",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "eu-taxud",
+   "economy": "AB",
+   "name": "DG TAXUD – Haberler",
+   "url": "https://taxation-customs.ec.europa.eu/news_en",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 10,
+   "sample": [
+    {
+     "title": "Publication of the Mind the Gap Communication",
+     "link": "https://taxation-customs.ec.europa.eu/news/publication-mind-gap-communication-2026-11-24_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "EU and UK agree to link Emission Trading Systems (ETS)",
+     "link": "https://taxation-customs.ec.europa.eu/news/eu-and-uk-agree-link-emission-trading-systems-ets-2026-11-20_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "EU Customs Authority holds first management board meeting in Lille",
+     "link": "https://taxation-customs.ec.europa.eu/news/eu-customs-authority-holds-first-management-board-meeting-lille-2026-11-20_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Extension of CBAM to Iceland and Norway",
+     "link": "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "CBAM: Commission adopts rules on the recognition of carbon prices paid in non-EU countries",
+     "link": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "eu-trade",
+   "economy": "AB",
+   "name": "DG TRADE – Haberler",
+   "url": "https://policy.trade.ec.europa.eu/news_en",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 5,
+   "sample": [
+    {
+     "title": "Commission imposes provisional import quotas on hybrid passenger vehicles",
+     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Commission initiates safeguard investigation into imports of certain composites",
+     "link": "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-certain-composites-2026-11-23_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Commission imposes anti-dumping duties on certain cold-rolled flat steel products",
+     "link": "https://policy.trade.ec.europa.eu/news/commission-imposes-anti-dumping-duties-certain-cold-rolled-flat-steel-products-2026-11-16_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Commission initiates safeguard investigation into imports of PET resin chemicals",
+     "link": "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-pet-resin-chemicals-2026-11-06_en",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Commission acts against imports of PET Spunbond from China",
+     "link": "https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-pet-spunbond-china-2026-10-30_en",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "eu-tdi",
+   "economy": "AB",
+   "name": "DG TRADE – Ticaret savunma (damping) bildirimleri",
+   "url": "https://tron.trade.ec.europa.eu/investigations/ongoing",
+   "lang": "en",
+   "limited": "Sayfa JavaScript ile yükleniyor; yalnızca sayfa değişikliği izlenir.",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "eu-ojl",
+   "economy": "AB",
+   "name": "EUR-Lex – Resmi Gazete L serisi",
+   "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 6,
+   "sample": [
+    {
+     "title": "CELEX:32026R2646: Commission Implementing Regulation (EU) 2026/2646 of 23 November 2026 amending or repealing certain regulations on the classification of goods in the Combined Nomenclature",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2646",
+     "date": "Mon, 30 Nov 2026 00:00:00 +0100",
+     "summary": ""
+    },
+    {
+     "title": "CELEX:32026L2610: Directive (EU) 2026/2610 of the European Parliament and of the Council of 25 November 2026 amending Directive 1999/62/EC as regards the variation of charges for heavy-duty vehicles based on their CO2 emissions and to clarify and simplify certain provisions (Text with EEA relevance)",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2610",
+     "date": "Fri, 27 Nov 2026 00:00:00 +0100",
+     "summary": ""
+    },
+    {
+     "title": "CELEX:32026R2614: Commission Implementing Regulation (EU) 2026/2614 of 23 November 2026 imposing a provisional safeguard measure with regard to imports of certain new hybrid vehicles designed for the transport of persons",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2614",
+     "date": "Tue, 24 Nov 2026 00:00:00 +0100",
+     "summary": ""
+    },
+    {
+     "title": "CELEX:32026D2579: Commission Implementing Decision (EU) 2026/2579 of 20 November 2026 terminating the anti-dumping investigation concerning imports of urea originating in Russia",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2579",
+     "date": "Mon, 23 Nov 2026 00:00:00 +0100",
+     "summary": ""
+    },
+    {
+     "title": "CELEX:32026D2608: Council Decision (EU) 2026/2608 of 9 November 2026 on the position to be taken on behalf of the European Union within the World Customs Organization with regard to a Recommendation concerning the amendment of the Nomenclature appended as an Annex to the Harmonized System Convention and the approval of Explanatory Notes, Classification Opinions or other advice on the interpretation of the Harmonized System and recommendations to secure uniformity in the interpretation of the Harmonized System under the Harmonized System Convention",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2608",
+     "date": "Mon, 23 Nov 2026 00:00:00 +0100",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "uk-hmrc",
+   "economy": "Birleşik Krallık",
+   "name": "HMRC – Haber ve duyurular",
+   "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-revenue-customs",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 1,
+   "sample": [
+    {
+     "title": "New Vaping Products Duty comes into effect",
+     "link": "https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect",
+     "date": "2026-10-01T00:01:09+01:00",
+     "summary": "New Vaping Products Duty comes into force from 1 October 2026."
+    }
+   ]
+  },
+  {
+   "id": "uk-tra",
+   "economy": "Birleşik Krallık",
+   "name": "Trade Remedies Authority",
+   "url": "https://www.gov.uk/search/all.atom?organisations%5B%5D=trade-remedies-authority",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 10,
+   "sample": [
+    {
+     "title": "UK Import Trends Monitor",
+     "link": "https://www.gov.uk/government/publications/import-trends-monitor",
+     "date": "2026-11-27T12:33:29+00:00",
+     "summary": "This new tool provides import data for goods to the UK over the past year, helping identify anomalies in volume and prices that may affect UK producers."
+    },
+    {
+     "title": "TRA proposes increasing anti-dumping measure on excavators",
+     "link": "https://www.gov.uk/government/news/tra-proposes-increasing-anti-dumping-measure-on-excavators",
+     "date": "2026-11-20T13:54:50+00:00",
+     "summary": "The TRA has proposed that the anti-dumping duties applying to excavators from China should be increased, to address an initial finding of absorption."
+    },
+    {
+     "title": "New measure imposed on hot-rolled steel plate from South Korea",
+     "link": "https://www.gov.uk/government/news/new-measure-imposed-on-hot-rolled-steel-plate-from-south-korea",
+     "date": "2026-11-19T15:45:17+00:00",
+     "summary": "Following a TRA investigation, the Secretary of State has decided to apply a new anti-dumping measure on imports of hot-rolled steel plate from South Korea."
+    },
+    {
+     "title": "TRA investigates imported robot lawn mowers",
+     "link": "https://www.gov.uk/government/news/tra-investigates-imported-robot-lawn-mowers",
+     "date": "2026-11-18T15:44:07+00:00",
+     "summary": "The Trade Remedies Authority has initiated a dumping investigation of robot lawn mower imports from China."
+    },
+    {
+     "title": "The TRA Board meeting minutes",
+     "link": "https://www.gov.uk/government/collections/the-tra-board-meeting-minutes",
+     "date": "2026-11-06T14:16:33+00:00",
+     "summary": "Board meeting minutes of the Trade Remedies Authority."
+    }
+   ]
+  },
+  {
+   "id": "uk-dbt",
+   "economy": "Birleşik Krallık",
+   "name": "Department for Business and Trade – tarife",
+   "url": "https://www.gov.uk/search/all.atom?keywords=tariff&organisations%5B%5D=department-for-business-and-trade",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 10,
+   "sample": [
+    {
+     "title": "The UK and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+     "link": "https://www.gov.uk/government/collections/the-uk-and-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnershipcptpp",
+     "date": "2026-11-27T09:50:11+00:00",
+     "summary": "Business guidance, treaty information and other documents to help you understand the UK’s membership of the CPTPP."
+    },
+    {
+     "title": "HSS fixed sum offer permission to appeal process: tariff of reasonable legal costs",
+     "link": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
+     "date": "2026-11-26T16:04:10+00:00",
+     "summary": "This guidance sets out the legal costs we will cover for the Horizon Shortfall Scheme (HSS) fixed sum offer permission to appeal process."
+    },
+    {
+     "title": "UK-Australia Free Trade Agreement",
+     "link": "https://www.gov.uk/government/collections/uk-australia-free-trade-agreement",
+     "date": "2026-11-24T10:41:58+00:00",
+     "summary": "Business guidance, explainers and other documents to help you understand the Free Trade Agreement (FTA) between the UK and Australia."
+    },
+    {
+     "title": "Horizon Shortfall Scheme (HSS): fixed sum offer permission to appeal process",
+     "link": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process",
+     "date": "2026-11-18T13:51:03+00:00",
+     "summary": "Guidance for HSS claimants considering making an application to the fixed sum offer (FSO) permission to appeal process."
+    },
+    {
+     "title": "Horizon Shortfall Scheme Appeals process guidance and principles",
+     "link": "https://www.gov.uk/guidance/horizon-shortfall-scheme-appeals-process-guidance-and-principles",
+     "date": "2026-11-18T13:49:46+00:00",
+     "summary": "Guidance for making an appeal under the Horizon Shortfall Scheme Appeals (HSSA) process and the underlying principles of how cases are assessed."
+    }
+   ]
+  },
+  {
+   "id": "uk-tariff-news",
+   "economy": "Birleşik Krallık",
+   "name": "UK Trade Tariff – Haberler",
+   "url": "https://www.trade-tariff.service.gov.uk/news",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 13,
+   "sample": [
+    {
+     "title": "Tariff stop press",
+     "link": "https://www.trade-tariff.service.gov.uk/news/collections/tariff-stop-press",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Service updates",
+     "link": "https://www.trade-tariff.service.gov.uk/news/collections/service_updates",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "View live issues log",
+     "link": "https://www.trade-tariff.service.gov.uk/live_issues",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Update to Commodity Code structure to maintain dynamic alignment with the EU – 27 November 2026",
+     "link": "https://www.trade-tariff.service.gov.uk/news/stories/update-to-commodity-code-structure-to-maintain-dynamic-alignment-with-the-eu--27-november-2026",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Update to Fuel Excise Tax Type 520",
+     "link": "https://www.trade-tariff.service.gov.uk/news/stories/update-to-fuel-excise-tax-type-520",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-bazg",
+   "economy": "İsviçre",
+   "name": "Federal İdare – EFD/BAZG basın bültenleri",
+   "url": "https://www.admin.ch/de/newnsb?dep=EFD",
+   "lang": "de",
+   "limited": "İsviçre federal sitesi (Akamai) bu sunucu IP'sini 403 ile engelliyor.",
+   "status": "error",
+   "error": "RuntimeError: HTTP 403",
+   "http": 403,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "ch-seco",
+   "economy": "İsviçre",
+   "name": "Federal İdare – WBF/SECO basın bültenleri",
+   "url": "https://www.admin.ch/de/newnsb?dep=WBF",
+   "lang": "de",
+   "limited": "İsviçre federal sitesi (Akamai) bu sunucu IP'sini 403 ile engelliyor.",
+   "status": "error",
+   "error": "RuntimeError: HTTP 403",
+   "http": 403,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "us-fr-cbp",
+   "economy": "ABD",
+   "name": "Federal Register – CBP",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=u-s-customs-and-border-protection",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 10,
+   "sample": [
+    {
+     "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+     "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
+     "date": "Fri, 27 Nov 2026 05:00:00 GMT",
+     "summary": "This document announces that U.S. Customs and Border Protection (CBP) will extend the comment period for an additional 45 days for interested parties to submit comments on the advance notice of proposed rulemaking (ANPRM) regarding supply chain visibility. The ANPRM was published in the Federal Regi"
+    },
+    {
+     "title": "Agency Information Collection Activities; Extension; Ship's Stores Declaration (CBP Form 1303)",
+     "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24148/agency-information-collection-activities-extension-ships-stores-declaration-cbp-form-1303",
+     "date": "Fri, 27 Nov 2026 05:00:00 GMT",
+     "summary": "The Department of Homeland Security, U.S. Customs and Border Protection (CBP) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). The information collection "
+    },
+    {
+     "title": "Agency Information Collection Activities; Revision; Exportation of Used Self-Propelled Vehicles",
+     "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24147/agency-information-collection-activities-revision-exportation-of-used-self-propelled-vehicles",
+     "date": "Fri, 27 Nov 2026 05:00:00 GMT",
+     "summary": "The Department of Homeland Security, U.S. Customs and Border Protection (CBP) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). The information collection "
+    },
+    {
+     "title": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Egypt",
+     "link": "https://www.federalregister.gov/documents/2026/11/23/2026-23795/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-egypt",
+     "date": "Mon, 23 Nov 2026 05:00:00 GMT",
+     "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations to reflect the extension of import restrictions on certain categories of archaeological and ethnological material from the Arab Republic of Egypt (Egypt), which were originally published in CBP Decision (CBP Dec.) 16-23, and s"
+    },
+    {
+     "title": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Greece",
+     "link": "https://www.federalregister.gov/documents/2026/11/20/2026-23724/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-greece",
+     "date": "Fri, 20 Nov 2026 05:00:00 GMT",
+     "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations to reflect the extension of import restrictions on certain categories of archaeological and ecclesiastical ethnological material from the Hellenic Republic (Greece), which were originally published in CBP Decision (Dec.) 11-25"
+    }
+   ]
+  },
+  {
+   "id": "us-fr-ustr",
+   "economy": "ABD",
+   "name": "Federal Register – USTR",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=trade-representative-office-of-united-states",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 6,
+   "sample": [
+    {
+     "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "The United States Trade Representative (Trade Representative) proposes a modification of the tariff action taken in connection with the Section 301 investigation of Brazil's acts, policies, and practices related to digital trade and electronic payment services; unfair, preferential tariffs; anti-cor"
+    },
+    {
+     "title": "Applications for Inclusion on the Binational Panels Roster Under the United States-Mexico-Canada Agreement",
+     "link": "https://www.federalregister.gov/documents/2026/11/18/2026-23412/applications-for-inclusion-on-the-binational-panels-roster-under-the-united-states-mexico-canada",
+     "date": "Wed, 18 Nov 2026 05:00:00 GMT",
+     "summary": "The United States-Mexico-Canada Agreement (USMCA) provides for the establishment of a roster of individuals to serve on binational panels convened to review final determinations in antidumping or countervailing duty (AD/CVD) proceedings and amendments to AD/CVD statutes of a USMCA Party. The United "
+    },
+    {
+     "title": "Notice of Product Exclusion Extensions: China's Acts, Policies, and Practices Related to Technology Transfer, Intellectual Property, and Innovation",
+     "link": "https://www.federalregister.gov/documents/2026/11/10/2026-22925/notice-of-product-exclusion-extensions-chinas-acts-policies-and-practices-related-to-technology",
+     "date": "Tue, 10 Nov 2026 05:00:00 GMT",
+     "summary": "In prior notices, the U.S. Trade Representative (Trade Representative) modified the actions in the Section 301 investigation of China's acts, policies, and practices related to technology transfer, intellectual property, and innovation by excluding from additional duties certain products of China. W"
+    },
+    {
+     "title": "Notice of Determination To Extend Section 301 Investigation of Vietnam's Acts, Policies, and Practices Related to Intellectual Property Protection and Enforcement",
+     "link": "https://www.federalregister.gov/documents/2026/11/10/2026-22868/notice-of-determination-to-extend-section-301-investigation-of-vietnams-acts-policies-and-practices",
+     "date": "Tue, 10 Nov 2026 05:00:00 GMT",
+     "summary": "The United States Trade Representative (Trade Representative) has determined to extend for three months the ongoing Section 301 investigation of certain acts, policies, and practices of the Government of Vietnam related to intellectual property (IP) protection and enforcement."
+    },
+    {
+     "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
+     "link": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and",
+     "date": "Tue, 10 Nov 2026 05:00:00 GMT",
+     "summary": "To allow for further discussion with China regarding the acts, policies, and practices at issue in this investigation, the U.S. Trade Representative (Trade Representative) is modifying the action taken in this investigation to further suspend that action for two months, until January 10, 2027."
+    }
+   ]
+  },
+  {
+   "id": "us-fr-ita",
+   "economy": "ABD",
+   "name": "Federal Register – ITA (damping/telafi)",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=international-trade-administration",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 100,
+   "sample": [
+    {
+     "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24233/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": ""
+    },
+    {
+     "title": "Disposable Aluminum Containers, Pans, Trays, and Lids From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24184/disposable-aluminum-containers-pans-trays-and-lids-from-the-peoples-republic-of-china-final",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "The U.S. Department of Commerce (Commerce) determines that imports of disposable aluminum containers, pans, trays, and lids (aluminum containers) completed in the Socialist Republic of Vietnam (Vietnam) using aluminum foil produced in the People's Republic of China (China) are circumventing the anti"
+    },
+    {
+     "title": "Stainless Steel Bar From India: Preliminary Results and Rescission of Antidumping Duty Administrative Review, in Part; 2024-2025; Correction",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24181/stainless-steel-bar-from-india-preliminary-results-and-rescission-of-antidumping-duty-administrative",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "The U.S. Department of Commerce (Commerce) published a notice of preliminary results and rescission in part of an administrative review of the antidumping duty order on stainless steel bar from India covering the period of review February 1, 2024, through January 31, 2025, in the Federal Register on"
+    },
+    {
+     "title": "Certain Choline Salts From the People's Republic of China: Preliminary Affirmative Countervailing Duty Determination, and Preliminary Affirmative Critical Circumstances Determination, in Part",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24180/certain-choline-salts-from-the-peoples-republic-of-china-preliminary-affirmative-countervailing-duty",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters of certain choline salts (choline salts) from the People's Republic of China (China). The period of investigation is January 1, 2025, through December 31, "
+    },
+    {
+     "title": "Certain Carbon and Alloy Steel Cut-to-Length Plate From the Federal Republic of Germany: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24179/certain-carbon-and-alloy-steel-cut-to-length-plate-from-the-federal-republic-of-germany-final",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "The U.S. Department of Commerce (Commerce) determines that certain carbon and alloy steel cut-to-length plate (CTL plate) from the Federal Republic of Germany (Germany) was not sold in the United States at less than normal value during the period of review (POR) May 1, 2024, through April 30, 2025."
+    }
+   ]
+  },
+  {
+   "id": "us-fr-usitc",
+   "economy": "ABD",
+   "name": "Federal Register – USITC",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=international-trade-commission",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 45,
+   "sample": [
+    {
+     "title": "Shopping Carts and Parts Thereof From China; Revised Schedule for the Subject Investigations",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24278/shopping-carts-and-parts-thereof-from-china-revised-schedule-for-the-subject-investigations",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": ""
+    },
+    {
+     "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II, DN 3955; the Commission is soliciting comments on any public interest issues raised by the complaint"
+    },
+    {
+     "title": "Certain Mobile Electronic Devices; Notice of the Commission's Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of the Investigation",
+     "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24208/certain-mobile-electronic-devices-notice-of-the-commissions-final-determination-finding-a-violation",
+     "date": "Mon, 30 Nov 2026 05:00:00 GMT",
+     "summary": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has found a violation of section 337 as to U.S. Patent No. 11,490,004 (\"the '004 patent\") in the above-captioned investigation, and no violation as to U.S. Patent Nos. 11,509,953 (\"the '953 patent\"); 11,445,241 (\"the "
+    },
+    {
+     "title": "Polytetramethylene Ether Glycol (PTMEG) From China, South Korea, Taiwan, and Vietnam; Scheduling of the Final Phase of Antidumping Duty Investigations; Correction",
+     "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24155/polytetramethylene-ether-glycol-ptmeg-from-china-south-korea-taiwan-and-vietnam-scheduling-of-the",
+     "date": "Fri, 27 Nov 2026 05:00:00 GMT",
+     "summary": "Corrections are made to the date the prehearing report will be placed on the nonpublic record; the deadline to request to appear at the hearing; the date of the prehearing conference; and the deadline for filing prehearing briefs."
+    },
+    {
+     "title": "Chromium Trioxide From India and Turkey; Determinations",
+     "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24053/chromium-trioxide-from-india-and-turkey-determinations",
+     "date": "Fri, 27 Nov 2026 05:00:00 GMT",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "us-fr-tariff",
+   "economy": "ABD",
+   "name": "Federal Register – 'tariff' geçen başkanlık belgeleri",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bterm%5D=tariff",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 1,
+   "sample": [
+    {
+     "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
+     "link": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
+     "date": "Mon, 02 Nov 2026 05:00:00 GMT",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "us-ustr",
+   "economy": "ABD",
+   "name": "USTR – Basın bültenleri",
+   "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 47,
+   "sample": [
+    {
+     "title": "Press Releases",
+     "link": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Readout of Ambassador Katherine Tai's Meeting with World Trade Organization Director General Ngozi Okonjo-Iweala",
+     "link": "https://ustr.gov/node/1aa7818e-4954-449e-b0ba-27745f490d20",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Reports and Publications",
+     "link": "https://ustr.gov/about-us/policy-offices/press-office/reports-and-publications",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Speeches and Remarks",
+     "link": "https://ustr.gov/about/policy-offices/press-office/speeches-and-remarks",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Blogs and Op-eds",
+     "link": "https://ustr.gov/about/policy-offices/press-office/blogs-and-op-eds",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "us-cbp-trade",
+   "economy": "ABD",
+   "name": "CBP – Ticaret haberleri",
+   "url": "https://www.cbp.gov/newsroom/national-media-release",
+   "lang": "en",
+   "limited": "CBP sitesi otomatik erişimi 403 ile engelliyor (bot koruması).",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "us-csms",
+   "economy": "ABD",
+   "name": "CBP CSMS mesajları (GovDelivery)",
+   "url": "https://www.cbp.gov/trade/automated/cargo-systems-messaging-service",
+   "lang": "en",
+   "limited": "CBP sitesi otomatik erişimi 403 ile engelliyor (bot koruması).",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 2,
+   "sample": [
+    {
+     "title": "ACE: The Import and Export Processing System",
+     "link": "https://www.cbp.gov/trade/automated",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "View Archived CSMS Messages",
+     "link": "https://www.cbp.gov/document/publications/csms-archive",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "us-cross",
+   "economy": "ABD",
+   "name": "CBP CROSS – Son sınıflandırma kararları",
+   "url": "https://rulings.cbp.gov/",
+   "lang": "en",
+   "limited": "CROSS API artık güvenlik parametresi istiyor; sınıflandırma kararları şimdilik izlenemiyor.",
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "us-usitc",
+   "economy": "ABD",
+   "name": "USITC – Haber bültenleri",
+   "url": "https://www.usitc.gov/press_room/news_release/news_release_index.htm",
+   "lang": "en",
+   "limited": "USITC sitesi otomatik erişimi 403 ile engelliyor; USITC belgeleri Federal Register akışından izleniyor.",
+   "status": "error",
+   "error": "RuntimeError: HTTP 403",
+   "http": 403,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "ca-cn",
+   "economy": "Kanada",
+   "name": "CBSA – Gümrük bildirimleri (Customs Notices)",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/menu-eng.html",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 3,
+   "sample": [
+    {
+     "title": "how the surtaxes apply at the border",
+     "link": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "consult our valid D-Memoranda",
+     "link": "https://www.cbsa-asfc.gc.ca/publications/dm-md/menu-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "different programs and services",
+     "link": "https://www.cbsa-asfc.gc.ca/menu-eng.html",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ca-sima",
+   "economy": "Kanada",
+   "name": "CBSA – Damping/sübvansiyon soruşturmaları",
+   "url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/menu-eng.html",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 687,
+   "sample": [
+    {
+     "title": "What you should know about dumping and subsidy investigations",
+     "link": "https://www.cbsa-asfc.gc.ca/sima-lmsi/brochure-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Measures in force",
+     "link": "https://www.cbsa-asfc.gc.ca/sima-lmsi/mif-mev/menu-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Notice of initiation of investigations",
+     "link": "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/tbt2026/tbt2026-ni-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Investigations schedule",
+     "link": "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/tbt2026/tbt2026-se-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Listing of counsel granted disclosure",
+     "link": "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/tbt2026/tbt2026-lc-eng.html",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ca-gazette2",
+   "economy": "Kanada",
+   "name": "Canada Gazette Part II",
+   "url": "https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 52,
+   "sample": [
+    {
+     "title": "Part II, volume 160, number 23",
+     "link": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Part II, volume 160, number 23 (1.4MB)",
+     "link": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/pdf/g2-16023.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Part II, volume 160, number 22",
+     "link": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/index-eng.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Part II, volume 160, number 22 (2.9MB)",
+     "link": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/pdf/g2-16022.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Part II, volume 160, number 21",
+     "link": "https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/index-eng.html",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ca-citt",
+   "economy": "Kanada",
+   "name": "CITT – Haberler",
+   "url": "https://www.citt-tcce.gc.ca/en/news",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 12,
+   "sample": [
+    {
+     "title": "Tribunal Finds Injury—Certain Unarmoured Building Cables from China",
+     "link": "https://www.citt-tcce.gc.ca/en/news/tribunal-finds-injury-certain-unarmoured-building-cables-china",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Read more about Tribunal Finds Injury—Certain Unarmoured Building Cables from China",
+     "link": "https://www.citt-tcce.gc.ca/en/news/tribunal-finds-injury-certain-unarmoured-building-cables-china",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Tribunal Continues Findings—Heavy Plate from Chinese Taipei and Germany",
+     "link": "https://www.citt-tcce.gc.ca/en/news/tribunal-continues-findings-heavy-plate-chinese-taipei-and-germany",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "continued its findings",
+     "link": "https://decisions.citt-tcce.gc.ca/citt-tcce/a/en/item/521615/index.do",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Read more about Tribunal Continues Findings—Heavy Plate from Chinese Taipei and Germany",
+     "link": "https://www.citt-tcce.gc.ca/en/news/tribunal-continues-findings-heavy-plate-chinese-taipei-and-germany",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ca-fin",
+   "economy": "Kanada",
+   "name": "Finance Canada – Haberler",
+   "url": "https://www.canada.ca/en/department-finance/news.html",
+   "lang": "en",
+   "limited": "canada.ca bu sunucu IP'sine boş yanıt dönüyor (aralıklı).",
+   "status": "error",
+   "error": "RuntimeError: curl: curl: (52) Empty reply from server",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "mx-dof",
+   "economy": "Meksika",
+   "name": "Diario Oficial de la Federación",
+   "url": "https://www.dof.gob.mx/",
+   "lang": "es",
+   "limited": "Sunucunun SSL sertifika zinciri eksik; güvenli doğrulama yapılamıyor.",
+   "status": "error",
+   "error": "SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Host",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "mx-se",
+   "economy": "Meksika",
+   "name": "Secretaría de Economía – Basın",
+   "url": "https://www.gob.mx/se/archivo/prensa",
+   "lang": "es",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 2,
+   "sample": [
+    {
+     "title": "México co-presidirá grupo para combatir triangulación ilegal de exportaciones; pide se cumplan reglas de origen antes de expandir TIPAT",
+     "link": "https://www.gob.mx/se/prensa/mexico-co-presidira-grupo-para-combatir-triangulacion-ilegal-de-exportaciones-pide-se-cumplan-reglas-de-origen-antes-de-expandir-tipat?idiom=es",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "El secretario Ebrard pide a países de la región Asia-Pacífico incrementar la compra de productos mexicanos y respetar las reglas de origen",
+     "link": "https://www.gob.mx/se/prensa/el-secretario-ebrard-pide-a-paises-de-la-region-asia-pacifico-incrementar-la-compra-de-productos-mexicanos-y-respetar-las-reglas-de-origen?idiom=es",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "cl-aduana",
+   "economy": "Şili",
+   "name": "Servicio Nacional de Aduanas – Haberler",
+   "url": "https://www.aduana.cl/",
+   "lang": "es",
+   "limited": null,
+   "status": "js",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "cl-subrei",
+   "economy": "Şili",
+   "name": "SUBREI – Haberler",
+   "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
+   "lang": "es",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 41,
+   "sample": [
+    {
+     "title": "/ Sala de Prensa",
+     "link": "https://www.subrei.gob.cl/sala-de-prensa",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Acuerdos comerciales Vigentes",
+     "link": "https://www.subrei.gob.cl/acuerdos-comerciales/acuerdos-comerciales-vigentes",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Acuerdos en negociación y suscritos",
+     "link": "https://www.subrei.gob.cl/acuerdos-comerciales/acuerdos-en-negociacion-y-suscritos",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Acuerdos de Promoción y Protección Recíproca de las Inversiones",
+     "link": "https://www.subrei.gob.cl/acuerdos-comerciales/acuerdos-de-promocion-y-proteccion-reciproca-de-las-inversiones",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Memorandos de entendimiento en minerales",
+     "link": "https://www.subrei.gob.cl/acuerdos-comerciales/memorandos-de-entendimiento",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-sunat",
+   "economy": "Peru",
+   "name": "SUNAT – Aduanas normativa",
+   "url": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/index.html",
+   "lang": "es",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 5,
+   "sample": [
+    {
+     "title": "Ley del Procedimiento Administrativo General",
+     "link": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-01.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Ley que regula el Proceso Contencioso Administrativo",
+     "link": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-02.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Ley General de Aduanas",
+     "link": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-03.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Arancel de Aduanas",
+     "link": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-04.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Ley de los Delitos Aduaneros",
+     "link": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-05.htm",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-mincetur",
+   "economy": "Peru",
+   "name": "MINCETUR – Haberler",
+   "url": "https://www.gob.pe/institucion/mincetur/noticias",
+   "lang": "es",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 1,
+   "sample": [
+    {
+     "title": "Mincetur invita a visitar “De Nuestras Manos 2026”, una de las ferias artesanales más importantes del Perú",
+     "link": "https://www.gob.pe/institucion/mincetur/noticias/1475574-mincetur-invita-a-visitar-de-nuestras-manos-2026-una-de-las-ferias-artesanales-mas-importantes-del-peru",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "au-acn",
+   "economy": "Avustralya",
+   "name": "ABF – Australian Customs Notices",
+   "url": "https://www.abf.gov.au/help-and-support/notices/australian-customs-notices",
+   "lang": "en",
+   "limited": "Liste JavaScript ile yükleniyor; yalnızca sayfa değişikliği izlenir.",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 15,
+   "sample": [
+    {
+     "title": "Open in this tab",
+     "link": "https://www.abf.gov.au/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Home Affairs Portfolio",
+     "link": "https://www.homeaffairs.gov.au/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Integrated Cargo System (ICS)",
+     "link": "https://www.ccf.customs.gov.au/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "National Security",
+     "link": "https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Transport Security",
+     "link": "https://www.homeaffairs.gov.au/about-us/our-portfolios/transport-security",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "au-adc",
+   "economy": "Avustralya",
+   "name": "Anti-Dumping Commission – Bildirimler",
+   "url": "https://www.industry.gov.au/anti-dumping-commission/current-cases-and-notices",
+   "lang": "en",
+   "limited": "industry.gov.au bu sunucu IP'sine boş yanıt dönüyor.",
+   "status": "error",
+   "error": "RuntimeError: curl: curl: (52) Empty reply from server",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "au-dfat",
+   "economy": "Avustralya",
+   "name": "DFAT – Ticaret haberleri",
+   "url": "https://www.dfat.gov.au/news/news",
+   "lang": "en",
+   "limited": "dfat.gov.au bu sunucu IP'sine boş yanıt dönüyor.",
+   "status": "error",
+   "error": "RuntimeError: curl: curl: (52) Empty reply from server",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "nz-customs",
+   "economy": "Yeni Zelanda",
+   "name": "NZ Customs – Haberler",
+   "url": "https://www.customs.govt.nz/about-us/news/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 6,
+   "sample": [
+    {
+     "title": "About Customs",
+     "link": "https://www.customs.govt.nz/about-us/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Media releases Read our media releases for news across the whole of Customs.",
+     "link": "https://www.customs.govt.nz/about-us/news/media-releases/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Our stories Here you will find Customs stories that go beyond traditional media releases.",
+     "link": "https://www.customs.govt.nz/about-us/news/our-stories/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Important notices Find updates to regulations, notes on revisions to forms and documents, and other important information.",
+     "link": "https://www.customs.govt.nz/about-us/news/important-notices/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Important notices archive Find updates to regulations, notes on revisions to forms and documents, and other important information.",
+     "link": "https://www.customs.govt.nz/about-us/news/important-notices-archive/",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "nz-mfat",
+   "economy": "Yeni Zelanda",
+   "name": "MFAT – Ticaret haberleri",
+   "url": "https://www.mfat.govt.nz/en/media-and-resources/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "nz-mbie-trem",
+   "economy": "Yeni Zelanda",
+   "name": "MBIE – Trade remedies",
+   "url": "https://www.mbie.govt.nz/business-and-employment/business/trade-and-tariffs/trade-remedies/",
+   "lang": "en",
+   "limited": null,
+   "status": "js",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "sg-customs",
+   "economy": "Singapur",
+   "name": "Singapore Customs – Haberler ve genelgeler",
+   "url": "https://www.customs.gov.sg/news/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 10,
+   "sample": [
+    {
+     "title": "24 November 2026 24 November 2026 NOS 362026 Notice of Seizure Notices of Seizure (opens in new tab)",
+     "link": "https://isomer-user-content.by.gov.sg/174/20891f6f-a925-497c-b2bc-640884e02baa/Notice of Seizure_36_2026  JYL8022.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "24 November 2026 24 November 2026 NOS 352026 Notice of Seizure Notices of Seizure (opens in new tab)",
+     "link": "https://isomer-user-content.by.gov.sg/174/c7c42d3c-dd43-4528-87df-68afc97db038/Notice of Seizure_35_2026 DFE9779.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "24 November 2026 24 November 2026 NOS 342026 Notice of Seizure Notices of Seizure (opens in new tab)",
+     "link": "https://isomer-user-content.by.gov.sg/174/d3519854-24d1-4b1f-b05e-d5484397ea45/Notice of Seizure_34_2026  JVP2450.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "24 November 2026 24 November 2026 Eight men arrested for suspected involvement in smuggling duty-unpaid cigarettes through parcel consignments Media Releases (opens in new tab)",
+     "link": "https://isomer-user-content.by.gov.sg/174/b43a87e9-8e49-45d2-aa7a-7edceeb54b43/Singapore Customs-ICA Joint Media Release 24 Nov 2026.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "20 November 2026 20 November 2026 222026 TradeNet Extended Downtime Notices (opens in new tab)",
+     "link": "https://isomer-user-content.by.gov.sg/174/ace3c903-02ad-4a5c-8063-69a0bf8ede2c/Notice_22_2026_Ver 1.pdf",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "sg-mti",
+   "economy": "Singapur",
+   "name": "MTI – Basın",
+   "url": "https://www.meti.gov.sg/Newsroom",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 2,
+   "sample": [
+    {
+     "title": "26 November 2026 26 November 2026 Transcript of DPM Gan Kim Yong’s Remarks at the media doorstop on 26 November 2026, on the Office of the United States Trade Representative (USTR)’s findings and proposed actions in Section 301 investigation into str",
+     "link": "https://www.meti.gov.sg/newsroom/transcript-of-dpm-gan-kim-yong-s-remarks-at-the-media-doorstop-on-26-november-2026--on-the-office-of-the-united-states-trade-representative--ustr--s-findings-and-proposed-actions-in-section-301-investigation-into-structural-excess-capacity/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "26 November 2026 26 November 2026 METI Media Statement on the Office of the United States Trade Representative (USTR)’s findings and proposed actions in Section 301 investigation into structural excess capacity 1. Press releases",
+     "link": "https://www.meti.gov.sg/newsroom/meti-media-statement-on-the-office-of-the-united-states-trade-representative--ustr--s-findings-and-proposed-actions-in-section-301-investigation-into-structural-excess-capacity/",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "my-jkdm",
+   "economy": "Malezya",
+   "name": "JKDM (Gümrük) – Duyurular",
+   "url": "https://www.customs.gov.my/ms/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 1,
+   "sample": [
+    {
+     "title": "Jabatan Kastam Diraja Malaysia",
+     "link": "https://www.customs.gov.my/ms/",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "my-miti",
+   "economy": "Malezya",
+   "name": "MITI – Basın bültenleri",
+   "url": "https://www.miti.gov.my/index.php/pages/view/4800",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 6,
+   "sample": [
+    {
+     "title": "Quotation Results",
+     "link": "https://www.miti.gov.my/index.php/pages/view/content8559.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "ASEAN Free Trade Area (AFTA)",
+     "link": "https://fta.miti.gov.my/index.php/pages/view/asean-afta",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Custom HS Explorer",
+     "link": "https://ezhs.customs.gov.my/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Trade Remedies",
+     "link": "http://traderemedies.miti.gov.my/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Preferential Certificate of Origin (PCO)",
+     "link": "https://www.miti.gov.my/index.php/pages/view/pco",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "th-customs",
+   "economy": "Tayland",
+   "name": "Thai Customs – Haberler",
+   "url": "https://www.customs.go.th/list_strc_simple_neted.php?ini_content=news&lang=en",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 35,
+   "sample": [
+    {
+     "title": "Restricted and Prohibited Items",
+     "link": "https://www.customs.go.th/cont_strc_simple.php?ini_content=individual_160426_01&lang=en&left_menu=menu_individual_submenu_03_01",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Guidelines for Airport Passengers",
+     "link": "https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Postal Import",
+     "link": "https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160922_01&lang=en&left_menu=menu_individual_submenu_01_160421_02",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Diplomatic Channel",
+     "link": "https://www.customs.go.th/cont_strc_simple.php?ini_content=individual_F01_160503_01&ini_menu=menu_individual_submenu_02&lang=en&left_menu=menu_individual_submenu_02_160503_01",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Donation Goods Import",
+     "link": "https://www.customs.go.th/cont_strc_simple.php?ini_content=individual_F01_160922_01&ini_menu=menu_individual_submenu_02&lang=en&left_menu=menu_individual_submenu_02_160922_01",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "th-dft",
+   "economy": "Tayland",
+   "name": "Department of Foreign Trade",
+   "url": "https://www.dft.go.th/en",
+   "lang": "en",
+   "limited": "Site 503 dönüyor (bakım/erişim engeli).",
+   "status": "error",
+   "error": "RuntimeError: HTTP 503",
+   "http": 503,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "ph-tc",
+   "economy": "Filipinler",
+   "name": "Tariff Commission",
+   "url": "https://tariffcommission.gov.ph/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 33,
+   "sample": [
+    {
+     "title": "Transparency",
+     "link": "https://tariffcommission.gov.ph/transparency",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Directory of Officials",
+     "link": "https://tariffcommission.gov.ph/contact-us/directory-of-officials",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "The Organization",
+     "link": "https://tariffcommission.gov.ph/about",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Vision, Mission, Quality Policy, Core Values and Strategic Goals",
+     "link": "https://tariffcommission.gov.ph/vision-and-mission",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Chief Officials",
+     "link": "https://tariffcommission.gov.ph/chief-officials",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "ph-boc",
+   "economy": "Filipinler",
+   "name": "Bureau of Customs (coğrafi engel olabilir)",
+   "url": "https://customs.gov.ph/",
+   "lang": "en",
+   "limited": "Filipinler dışından erişim engelli (403).",
+   "status": "error",
+   "error": "RuntimeError: HTTP 403",
+   "http": 403,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "jp-customs",
+   "economy": "Japonya",
+   "name": "Japan Customs – Yenilikler",
+   "url": "https://www.customs.go.jp/news/index.htm",
+   "lang": "ja",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 151,
+   "sample": [
+    {
+     "title": "輸入数量に基づく特別緊急関税の発動日を公表しました",
+     "link": "http://www.customs.go.jp/zeikan/seido/safeguard/z7_3/h202611.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "貿易統計（令和８年11月上旬分速報）",
+     "link": "https://www.customs.go.jp/toukei/latest/index.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "価格の換算に用いる外国為替相場（令和８年11月29日〜令和８年12月５日）",
+     "link": "https://www.customs.go.jp/tetsuzuki/kawase/index.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "EU税関改革セミナーの開催について",
+     "link": "https://www.customs.go.jp/news/20261120_eu.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "貿易統計（令和８年10月分速報発表）",
+     "link": "https://www.customs.go.jp/toukei/latest/index.htm",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "jp-meti",
+   "economy": "Japonya",
+   "name": "METI – Ticaret politikası haberleri",
+   "url": "https://www.meti.go.jp/english/press/index.html",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 36,
+   "sample": [
+    {
+     "title": "Decision to Extend the Taxable Period of Anti-Dumping Duties on Potassium Hydroxide Originating in the Republic of Korea and the People’s Republic of China",
+     "link": "https://www.meti.go.jp/english/press/2026/11/20261127003.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Decision to Impose a Definitive Anti-Dumping Duty on Bisphenol A Originating in the Republic of Korea and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu",
+     "link": "https://www.meti.go.jp/english/press/2026/11/20261127002.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Decision to Impose a Definitive Anti-Dumping Duty on Hot-Dipped Galvanized Steel Coil, Sheet and Strip Originating in the Republic of Korea and the People’s Republic of China",
+     "link": "https://www.meti.go.jp/english/press/2026/11/20261127001.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Decision to Impose a Definitive Anti-Dumping Duty on Nickel-Added Cold-Rolled Stainless Steel Coil, Sheet and Strip Originating in or Exported from the People’s Republic of China and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu",
+     "link": "https://www.meti.go.jp/english/press/2026/10/20261027001.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Initiation of the Investigation of Anti-Dumping Duty on Pigments and Preparations Based on Rutile Titanium Dioxide Originating in the People’s Republic of China",
+     "link": "https://www.meti.go.jp/english/press/2026/10/20261016001.html",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "cn-gacc",
+   "economy": "Çin",
+   "name": "GACC (Gümrük Genel İdaresi) – Duyurular",
+   "url": "https://www.customs.gov.cn/customs/302249/302266/index.html",
+   "lang": "zh",
+   "limited": "Sunucunun SSL sertifika zinciri eksik olabilir.",
+   "status": "error",
+   "error": "SSLError: HTTPSConnectionPool(host='www.customs.gov.cn', port=443): Max retries exceeded with url: /customs/302249/302266/index.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAI",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "cn-tariff-comm",
+   "economy": "Çin",
+   "name": "Danıştay Gümrük Tarife Komisyonu (Maliye Bak.)",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/",
+   "lang": "zh",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 11,
+   "sample": [
+    {
+     "title": "国务院关税税则委员会关于调整对原产于美国的进口商品加征关税措施的公告",
+     "link": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202611/t20261109_4004260.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "国务院关税税则委员会关于对非洲建交国实施零关税举措的公告",
+     "link": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202604/t20260428_3988616.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "国务院关税税则委员会关于对原产于刚果（布）的部分进口货物实施共同发展经济伙伴关系协...",
+     "link": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202603/t20260326_3986134.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "关于中国国际服务贸易交易会展期内销售的进口展品税收优惠政策的通知",
+     "link": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202603/t20260303_3984571.htm",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "关于“十五五”期间中西部地区国际性展会展期内销售的进口展品税收优惠政策的通知",
+     "link": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202603/t20260303_3984570.htm",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "cn-mofcom",
+   "economy": "Çin",
+   "name": "MOFCOM – Ticaret çareleri duyuruları",
+   "url": "https://www.mofcom.gov.cn/zcfb/index.html",
+   "lang": "zh",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 26,
+   "sample": [
+    {
+     "title": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知",
+     "link": "https://www.mofcom.gov.cn/zcfb/fwmy/art/2026/art_b12e0fa718c74f2b97b654fc18b093a2.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "公布继续调整实施商务部公告2024年第46号的决定",
+     "link": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_2c2f13b7cf8a47cf85a0411daa1e64f8.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "商务部等9部门关于深入推进再生资源回收体系建设 促进回收行业高质量发展的意见",
+     "link": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_1c6148fb278d47e0bfa38e2e8a9d575c.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "中华人民共和国商务部令二〇二六年第4号 关于继续暂停对韩华海洋株式会社5家美国相关子公司实施反制措施2个月的决定",
+     "link": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_538d455ad2a743af94b07bc04744fb03.html",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "商务部、海关总署公告2026年第58号 公布继续暂停实施商务部、海关总署公告2025年第55号、56号、57号、58号及商务部公告2025年第61号、62号的决定",
+     "link": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_2120417f1e21472bbe3efafdfcbd3f43.html",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "kr-kcs",
+   "economy": "Güney Kore",
+   "name": "Korea Customs Service – Haberler",
+   "url": "https://www.customs.go.kr/english/na/ntt/selectNttList.do?mi=8051&bbsId=1362",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 8,
+   "sample": [
+    {
+     "title": "Korea Customs Service",
+     "link": "https://www.customs.go.kr/english/main.do",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Certificate of Origin",
+     "link": "https://www.customs.go.kr/english/co/CertificateOfOriginViewNew.do?mi=8039",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Approved Exporter",
+     "link": "https://www.customs.go.kr/english/ad/apreExp/apreExpView.do?mi=8040",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Search of the Certificate of Non-Manipulation",
+     "link": "https://www.customs.go.kr/english/ad/nonMani/nonManiView.do?mi=11766",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "KCS Tariff D/B(Inquiry)",
+     "link": "https://www.customs.go.kr/english/ad/ct/CustomsTariffList.do?mi=8037",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "kr-ktc",
+   "economy": "Güney Kore",
+   "name": "Korea Trade Commission",
+   "url": "https://www.ktc.go.kr/",
+   "lang": "ko",
+   "limited": "Kore dışından bağlantı sıfırlanıyor.",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 1,
+   "sample": [
+    {
+     "title": "재미있는 무역구제제도 소개",
+     "link": "https://www.ktc.go.kr/uploads/ktc_webtoon_240620.pdf",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "in-cbic",
+   "economy": "Hindistan",
+   "name": "CBIC – Gümrük bildirimleri (tarife)",
+   "url": "https://taxinformation.cbic.gov.in/",
+   "lang": "en",
+   "limited": "Sunucunun SSL sertifika zinciri eksik; güvenli doğrulama yapılamıyor.",
+   "status": "error",
+   "error": "SSLError: HTTPSConnectionPool(host='taxinformation.cbic.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify ",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "in-dgtr",
+   "economy": "Hindistan",
+   "name": "DGTR – Soruşturmalar",
+   "url": "https://www.dgtr.gov.in/en",
+   "lang": "en",
+   "limited": "Site HTTPS isteğini düz HTTP'ye yönlendiriyor; proxy yalnızca HTTPS geçiriyor.",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 71,
+   "sample": [
+    {
+     "title": "Initiation of Anti-Dumping Investigation concerning imports of Clavulanic Acid (also known as Potassium Clavulanate) and its Amine Salt originating in or exported from China PR and the European Union",
+     "link": "https://www.dgtr.gov.in/en/anti-dumping-cases/initiation-anti-dumping-investigation-concerning-imports-clavulanic-acid-also",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Anti-dumping investigation concerning imports of 'Sodium Cyanide (NaCN)' originating in or exported from China PR, European Union, Japan and Korea RP.",
+     "link": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-sodium-cyanide-nacn-originating-or",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Anti-dumping investigation concerning imports of Toluene DiIsocyanate-(TDI) originating in or exported from China PR, Japan and Korea RP",
+     "link": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-toluene-diisocyanate-tdi",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Initiation of Countervailing Duty Investigation concerning imports of Copper Tubes and Pipes from Malaysia, Thailand and Vietnam",
+     "link": "https://www.dgtr.gov.in/en/countervailing-duty-investigation/initiation-countervailing-duty-investigation-concerning-imports-0",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Suo-Moto in anti-dumping investigation concerning imports of “Aluminium Extrusion Profiles, Structures and Articles thereof” from China PR, Malaysia, Vietnam and Thailand",
+     "link": "https://www.dgtr.gov.in/en/anti-dumping-cases/suo-moto-anti-dumping-investigation-concerning-imports-aluminium-extrusion",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "in-dgft",
+   "economy": "Hindistan",
+   "name": "DGFT – Bildirimler",
+   "url": "https://www.dgft.gov.in/CP/?opt=notification",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 74,
+   "sample": [
+    {
+     "title": "GOVERNMENT OF INDIA",
+     "link": "http://india.gov.in/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "वाणिज्य एवं उद्योग मंत्रालय",
+     "link": "http://commerce.gov.in/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "MINISTRY OF COMMERCE AND INDUSTRY",
+     "link": "http://commerce.gov.in/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Jan Sunwai Facility",
+     "link": "https://www.dgft.gov.in/CP/?opt=ra-vclinks",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "DGFT Organisation Structure",
+     "link": "https://www.dgft.gov.in/CP/?opt=dgft-organization",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "in-pib-fin",
+   "economy": "Hindistan",
+   "name": "PIB – Maliye Bakanlığı basın",
+   "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "sample": []
+  },
+  {
+   "id": "id-bc",
+   "economy": "Endonezya",
+   "name": "Bea Cukai – Haberler",
+   "url": "https://www.beacukai.go.id/",
+   "lang": "id",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 7,
+   "sample": [
+    {
+     "title": "kurs hari ini",
+     "link": "https://www.beacukai.go.id/kurs",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Selamat Datang",
+     "link": "https://www.beacukai.go.id/selamat-datang",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Barang Kiriman",
+     "link": "https://www.beacukai.go.id/barangkiriman",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Barang Pindahan",
+     "link": "https://www.beacukai.go.id/barang-pindahan",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Waspada Penipuan",
+     "link": "https://www.beacukai.go.id/amanbersama",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "id-jdih",
+   "economy": "Endonezya",
+   "name": "Kemenkeu JDIH – PMK düzenlemeleri",
+   "url": "https://jdih.kemenkeu.go.id/",
+   "lang": "id",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 2,
+   "sample": [
+    {
+     "title": "Tarif Bunga Informasi tarif bunga mingguan berdasarkan KMK.",
+     "link": "https://fiskal.kemenkeu.go.id/informasi-publik/kmk-tarif-bunga",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "PMK 75 TAHUN 2026 12 Okt 2026 Perubahan atas Peraturan Menteri Keuangan Nomor 85 Tahun 2023 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Bersifat Volatil yang Berlaku pada Kementerian Pertanian",
+     "link": "https://jdih.kemenkeu.go.id/dok/pmk-75-tahun-2026",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "id-kadi",
+   "economy": "Endonezya",
+   "name": "KADI (Anti-damping Komitesi)",
+   "url": "https://kadi.kemendag.go.id/",
+   "lang": "id",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 31,
+   "sample": [
+    {
+     "title": "KADI Gelar Kegiatan Peningkatan Pemahaman Terkait Anti Circumvention",
+     "link": "https://kadi.kemendag.go.id/berita/kadi-gelar-kegiatan-peningkatan-pemahaman-terkait-anti-circumvention",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "KADI Lakukan Verifikasi Lapangan ke PT Cometa Can dalam Penyelidikan Interim Review Antidumping atas Produk Impor Tinplate asal RRT",
+     "link": "https://kadi.kemendag.go.id/berita/kadi-lakukan-verifikasi-lapangan-ke-pt-cometa-can-dalam-penyelidikan-interim-review-antidumping-atas-produk-impor-tinplate-asal-rrt",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "KADI Lakukan Verifikasi Lapangan ke PT Nippon Shokubai Indonesia dalam Penyelidikan Antidumping atas Produk Impor Superabsorbent Polymer (SAP) asal asal RRT",
+     "link": "https://kadi.kemendag.go.id/berita/2026-11-20-kadi-lakukan-verifikasi-lapangan-ke-pt-nippon-shokubai-indonesia-dalam-penyelidikan-antidumping-atas-produk-impor-superabsorbent-polymer-sap-asal-asal-rrt",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "KADI Gelar Rapat Koordinasi Penyusunan Gagasan Sampling dan Perhitungan Margin Dumping",
+     "link": "https://kadi.kemendag.go.id/berita/kadi-gelar-rapat-koordinasi-penyusunan-gagasan-sampling-dan-perhitungan-margin-dumping",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "KADI Evaluasi Dampak Pengenaan BMAD Ubin Keramik di PT Angsa Daya (IKAD)",
+     "link": "https://kadi.kemendag.go.id/berita/kadi-evaluasi-dampak-pengenaan-bmad-ubin-keramik-di-pt-angsa-daya-ikad",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "bn-mofe",
+   "economy": "Brunei",
+   "name": "Kraliyet Gümrük ve Tüketim Vergileri Dairesi",
+   "url": "https://www.customs.gov.bn/",
+   "lang": "en",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 28,
+   "sample": [
+    {
+     "title": "HS Code Ruling",
+     "link": "https://www.customs.gov.bn/hs-code-ruling/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Hari Keputeraan KDYMM yang ke-80",
+     "link": "https://www.customs.gov.bn/hari-keputeraan-kdymm-yang-ke-80/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "HS Code Notification",
+     "link": "https://www.customs.gov.bn/hs-code-notification/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Declaration Guidelines",
+     "link": "https://www.customs.gov.bn/declaration-guidelines-2/",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Notice – CUKAI PLASTIK",
+     "link": "https://www.customs.gov.bn/notice-cukai-plastik/",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "vn-customs",
+   "economy": "Vietnam",
+   "name": "Vietnam Gümrüğü (coğrafi engel olabilir)",
+   "url": "https://www.customs.gov.vn/",
+   "lang": "vi",
+   "limited": "Vietnam dışından bağlantı sıfırlanıyor (coğrafi engel).",
+   "status": "error",
+   "error": "RuntimeError: curl: curl: (35) Recv failure: Connection reset by peer",
+   "http": null,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 0,
+   "fail_streak": 1
+  },
+  {
+   "id": "vn-trav",
+   "economy": "Vietnam",
+   "name": "Ticaret Çareleri Dairesi (MOIT)",
+   "url": "https://trav.gov.vn/",
+   "lang": "vi",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 26,
+   "sample": [
+    {
+     "title": "Tin điều tra của nước ngoài",
+     "link": "https://trav.gov.vn/default.aspx?page=news&do=browse&category_id=061fcf6d-54dd-4a7b-9293-33e0c3c218ad",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Hoa Kỳ ban hành kết luận sơ bộ điều tra chống lẩn tránh thuế chống bán phá giá và chống trợ cấp với bánh xe bằng thép 22,5-24,5 inch có xuất xứ từ Trung Quốc",
+     "link": "https://trav.gov.vn/default.aspx?page=news-detail&do=detail&id=3e8627ed-5ef1-49f2-ab7b-0c6bd6cff152",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Tin hoạt động",
+     "link": "https://trav.gov.vn/default.aspx?page=news&do=browse&category_id=dc20631d-b698-41fe-b945-72a1a71e8c8c",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Ký kết Bản ghi nhớ trao đổi và hợp tác trong lĩnh vực phòng vệ thương mại giữa Cục Phòng vệ thương mại thuộc Bộ Công Thương nước Cộng hòa xã hội chủ nghĩa Việt Nam và Bộ Kinh doanh, Đổi mới sáng tạo, Khoa học và Thương mại của Chính phủ Liên hiệp Vươ",
+     "link": "https://trav.gov.vn/default.aspx?page=news-detail&do=detail&id=35985757-c685-42c8-a108-de0090d95e7a",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Hoa Kỳ ban hành Kết luận sơ bộ không có hành vi lẩn tránh biện pháp phòng vệ thương mại đối với sản phẩm thép chống ăn mòn (CORE) được sản xuất tại Indonesia sử dụng thép cán nguội có xuất xứ Việt Nam",
+     "link": "https://trav.gov.vn/default.aspx?page=news-detail&do=detail&id=5cf50589-9240-4914-b708-8e80f7251664",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "kh-gdce",
+   "economy": "Kamboçya",
+   "name": "GDCE (yalnızca JS – erişim sınırlı)",
+   "url": "https://www.customs.gov.kh/",
+   "lang": "km",
+   "limited": "İçerik yalnızca JavaScript/API ile yükleniyor.",
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 5,
+   "sample": [
+    {
+     "title": "ច្បាប់និងបទប្បញ្ញត្តិជាច្រើនទៀត",
+     "link": "https://www.customs.gov.kh/laws-and-regulations",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "សេចក្ដីប្រកាសព័ត៌មានជាច្រើនទៀត",
+     "link": "https://www.customs.gov.kh/announcements",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "អត្រាប្ដូរប្រាក់ជាច្រើនទៀត",
+     "link": "https://www.customs.gov.kh/publications/1566-exchange-rate-km",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "វីដេអូជាច្រើនទៀត",
+     "link": "https://www.customs.gov.kh/videos",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "សំណួរជាច្រើនទៀត",
+     "link": "https://www.customs.gov.kh/faqs",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "mm-customs",
+   "economy": "Myanmar",
+   "name": "Myanmar Customs Department",
+   "url": "https://www.customs.gov.mm/",
+   "lang": "my",
+   "limited": null,
+   "status": "ok",
+   "error": "",
+   "http": 200,
+   "new": [],
+   "changed": false,
+   "baseline": true,
+   "item_count": 23,
+   "sample": [
+    {
+     "title": "ပြည်သူသို့အသိပေးကြေညာချက်",
+     "link": "https://customs.gov.mm/admin/storage/files/CEIR%20Announcement.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "အကောက်ခွန်ဦးစီးဌာနမှ အလုပ်သင် ဒုတိယအကောက်ခွန်မှူးရာထူး (၆၅) နေရာအတွက် လျှောက်လွှာခေါ်ယူခြင်း",
+     "link": "https://customs.gov.mm/admin/storage/files/Newspaper%20DCI.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "အကောက်ခွန်ဦးစီးဌာနမှ အကောက်ခွန်ထိန်းရာထူး (၃၀) နေရာအတွက် လျှောက်လွှာခေါ်ယူခြင်း",
+     "link": "https://customs.gov.mm/admin/storage/files/Newspaper%20Other%20Rank.pdf",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Saturday May 11th, 2024",
+     "link": "https://www.customs.gov.mm/indexaffb.html?p=1171",
+     "date": "",
+     "summary": ""
+    },
+    {
+     "title": "Saturday May 11th, 2024 Saturday May 11th, 2024",
+     "link": "https://www.customs.gov.mm/index043d.html?p=1169",
+     "date": "",
+     "summary": ""
+    }
+   ]
+  }
+ ]
+}

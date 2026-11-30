@@ -1,0 +1,581 @@
+{
+ "_aciklama": "Tarife haberleri kaynak listesi. type: rss | html | json. filter: true ise yalnızca anahtar kelime içeren öğeler raporlanır (yüksek hacimli kaynaklar).",
+ "_bakim": "Her Ocak ayında yıl içeren URL'leri kontrol edin (Şili, Peru, Kanada, Meksika).",
+ "sources": [
+  {
+   "id": "wto-news",
+   "economy": "Uluslararası",
+   "name": "WTO – Son haberler",
+   "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+   "type": "rss",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "wco-news",
+   "economy": "Uluslararası",
+   "name": "WCO – Haber odası",
+   "url": "https://www.wcoomd.org/en/media/newsroom.aspx",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "eu-taxud",
+   "economy": "AB",
+   "name": "DG TAXUD – Haberler",
+   "url": "https://taxation-customs.ec.europa.eu/news_en",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "eu-trade",
+   "economy": "AB",
+   "name": "DG TRADE – Haberler",
+   "url": "https://policy.trade.ec.europa.eu/news_en",
+   "type": "html",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "eu-tdi",
+   "economy": "AB",
+   "name": "DG TRADE – Ticaret savunma (damping) bildirimleri",
+   "url": "https://tron.trade.ec.europa.eu/investigations/ongoing",
+   "type": "html",
+   "lang": "en",
+   "limited": "Sayfa JavaScript ile yükleniyor; yalnızca sayfa değişikliği izlenir."
+  },
+  {
+   "id": "eu-ojl",
+   "economy": "AB",
+   "name": "EUR-Lex – Resmi Gazete L serisi",
+   "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+   "type": "rss",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "uk-hmrc",
+   "economy": "Birleşik Krallık",
+   "name": "HMRC – Haber ve duyurular",
+   "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-revenue-customs",
+   "type": "rss",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "uk-tra",
+   "economy": "Birleşik Krallık",
+   "name": "Trade Remedies Authority",
+   "url": "https://www.gov.uk/search/all.atom?organisations%5B%5D=trade-remedies-authority",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "uk-dbt",
+   "economy": "Birleşik Krallık",
+   "name": "Department for Business and Trade – tarife",
+   "url": "https://www.gov.uk/search/all.atom?keywords=tariff&organisations%5B%5D=department-for-business-and-trade",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "uk-tariff-news",
+   "economy": "Birleşik Krallık",
+   "name": "UK Trade Tariff – Haberler",
+   "url": "https://www.trade-tariff.service.gov.uk/news",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "ch-bazg",
+   "economy": "İsviçre",
+   "name": "Federal İdare – EFD/BAZG basın bültenleri",
+   "url": "https://www.admin.ch/de/newnsb?dep=EFD",
+   "type": "html",
+   "lang": "de",
+   "filter": true,
+   "limited": "İsviçre federal sitesi (Akamai) bu sunucu IP'sini 403 ile engelliyor."
+  },
+  {
+   "id": "ch-seco",
+   "economy": "İsviçre",
+   "name": "Federal İdare – WBF/SECO basın bültenleri",
+   "url": "https://www.admin.ch/de/newnsb?dep=WBF",
+   "type": "html",
+   "lang": "de",
+   "filter": true,
+   "limited": "İsviçre federal sitesi (Akamai) bu sunucu IP'sini 403 ile engelliyor."
+  },
+  {
+   "id": "us-fr-cbp",
+   "economy": "ABD",
+   "name": "Federal Register – CBP",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=u-s-customs-and-border-protection",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "us-fr-ustr",
+   "economy": "ABD",
+   "name": "Federal Register – USTR",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=trade-representative-office-of-united-states",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "us-fr-ita",
+   "economy": "ABD",
+   "name": "Federal Register – ITA (damping/telafi)",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=international-trade-administration",
+   "type": "rss",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "us-fr-usitc",
+   "economy": "ABD",
+   "name": "Federal Register – USITC",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=international-trade-commission",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "us-fr-tariff",
+   "economy": "ABD",
+   "name": "Federal Register – 'tariff' geçen başkanlık belgeleri",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bterm%5D=tariff",
+   "type": "rss",
+   "lang": "en"
+  },
+  {
+   "id": "us-ustr",
+   "economy": "ABD",
+   "name": "USTR – Basın bültenleri",
+   "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "us-cbp-trade",
+   "economy": "ABD",
+   "name": "CBP – Ticaret haberleri",
+   "url": "https://www.cbp.gov/newsroom/national-media-release",
+   "type": "html",
+   "lang": "en",
+   "filter": true,
+   "limited": "CBP sitesi otomatik erişimi 403 ile engelliyor (bot koruması)."
+  },
+  {
+   "id": "us-csms",
+   "economy": "ABD",
+   "name": "CBP CSMS mesajları (GovDelivery)",
+   "url": "https://www.cbp.gov/trade/automated/cargo-systems-messaging-service",
+   "type": "html",
+   "lang": "en",
+   "limited": "CBP sitesi otomatik erişimi 403 ile engelliyor (bot koruması)."
+  },
+  {
+   "id": "us-cross",
+   "economy": "ABD",
+   "name": "CBP CROSS – Son sınıflandırma kararları",
+   "url": "https://rulings.cbp.gov/",
+   "type": "json",
+   "lang": "en",
+   "json_items": "rulings",
+   "json_title": [
+    "rulingNumber",
+    "subject"
+   ],
+   "limited": "CROSS API artık güvenlik parametresi istiyor; sınıflandırma kararları şimdilik izlenemiyor."
+  },
+  {
+   "id": "us-usitc",
+   "economy": "ABD",
+   "name": "USITC – Haber bültenleri",
+   "url": "https://www.usitc.gov/press_room/news_release/news_release_index.htm",
+   "type": "html",
+   "lang": "en",
+   "limited": "USITC sitesi otomatik erişimi 403 ile engelliyor; USITC belgeleri Federal Register akışından izleniyor."
+  },
+  {
+   "id": "ca-cn",
+   "economy": "Kanada",
+   "name": "CBSA – Gümrük bildirimleri (Customs Notices)",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/menu-eng.html",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "ca-sima",
+   "economy": "Kanada",
+   "name": "CBSA – Damping/sübvansiyon soruşturmaları",
+   "url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/menu-eng.html",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "ca-gazette2",
+   "economy": "Kanada",
+   "name": "Canada Gazette Part II",
+   "url": "https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html",
+   "type": "html",
+   "lang": "en",
+   "filter": false,
+   "notes": "URL yıl içerir – her Ocak güncelleyin."
+  },
+  {
+   "id": "ca-citt",
+   "economy": "Kanada",
+   "name": "CITT – Haberler",
+   "url": "https://www.citt-tcce.gc.ca/en/news",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "ca-fin",
+   "economy": "Kanada",
+   "name": "Finance Canada – Haberler",
+   "url": "https://www.canada.ca/en/department-finance/news.html",
+   "type": "html",
+   "lang": "en",
+   "filter": true,
+   "limited": "canada.ca bu sunucu IP'sine boş yanıt dönüyor (aralıklı)."
+  },
+  {
+   "id": "mx-dof",
+   "economy": "Meksika",
+   "name": "Diario Oficial de la Federación",
+   "url": "https://www.dof.gob.mx/",
+   "type": "html",
+   "lang": "es",
+   "filter": true,
+   "limited": "Sunucunun SSL sertifika zinciri eksik; güvenli doğrulama yapılamıyor."
+  },
+  {
+   "id": "mx-se",
+   "economy": "Meksika",
+   "name": "Secretaría de Economía – Basın",
+   "url": "https://www.gob.mx/se/archivo/prensa",
+   "type": "html",
+   "lang": "es",
+   "filter": true
+  },
+  {
+   "id": "cl-aduana",
+   "economy": "Şili",
+   "name": "Servicio Nacional de Aduanas – Haberler",
+   "url": "https://www.aduana.cl/",
+   "type": "html",
+   "lang": "es",
+   "notes": "URL yılla değişebilir."
+  },
+  {
+   "id": "cl-subrei",
+   "economy": "Şili",
+   "name": "SUBREI – Haberler",
+   "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias",
+   "type": "html",
+   "lang": "es"
+  },
+  {
+   "id": "pe-sunat",
+   "economy": "Peru",
+   "name": "SUNAT – Aduanas normativa",
+   "url": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/index.html",
+   "type": "html",
+   "lang": "es"
+  },
+  {
+   "id": "pe-mincetur",
+   "economy": "Peru",
+   "name": "MINCETUR – Haberler",
+   "url": "https://www.gob.pe/institucion/mincetur/noticias",
+   "type": "html",
+   "lang": "es",
+   "filter": true
+  },
+  {
+   "id": "au-acn",
+   "economy": "Avustralya",
+   "name": "ABF – Australian Customs Notices",
+   "url": "https://www.abf.gov.au/help-and-support/notices/australian-customs-notices",
+   "type": "html",
+   "lang": "en",
+   "limited": "Liste JavaScript ile yükleniyor; yalnızca sayfa değişikliği izlenir."
+  },
+  {
+   "id": "au-adc",
+   "economy": "Avustralya",
+   "name": "Anti-Dumping Commission – Bildirimler",
+   "url": "https://www.industry.gov.au/anti-dumping-commission/current-cases-and-notices",
+   "type": "html",
+   "lang": "en",
+   "limited": "industry.gov.au bu sunucu IP'sine boş yanıt dönüyor."
+  },
+  {
+   "id": "au-dfat",
+   "economy": "Avustralya",
+   "name": "DFAT – Ticaret haberleri",
+   "url": "https://www.dfat.gov.au/news/news",
+   "type": "html",
+   "lang": "en",
+   "filter": true,
+   "limited": "dfat.gov.au bu sunucu IP'sine boş yanıt dönüyor."
+  },
+  {
+   "id": "nz-customs",
+   "economy": "Yeni Zelanda",
+   "name": "NZ Customs – Haberler",
+   "url": "https://www.customs.govt.nz/about-us/news/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "nz-mfat",
+   "economy": "Yeni Zelanda",
+   "name": "MFAT – Ticaret haberleri",
+   "url": "https://www.mfat.govt.nz/en/media-and-resources/",
+   "type": "html",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "nz-mbie-trem",
+   "economy": "Yeni Zelanda",
+   "name": "MBIE – Trade remedies",
+   "url": "https://www.mbie.govt.nz/business-and-employment/business/trade-and-tariffs/trade-remedies/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "sg-customs",
+   "economy": "Singapur",
+   "name": "Singapore Customs – Haberler ve genelgeler",
+   "url": "https://www.customs.gov.sg/news/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "sg-mti",
+   "economy": "Singapur",
+   "name": "MTI – Basın",
+   "url": "https://www.meti.gov.sg/Newsroom",
+   "type": "html",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "my-jkdm",
+   "economy": "Malezya",
+   "name": "JKDM (Gümrük) – Duyurular",
+   "url": "https://www.customs.gov.my/ms/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "my-miti",
+   "economy": "Malezya",
+   "name": "MITI – Basın bültenleri",
+   "url": "https://www.miti.gov.my/index.php/pages/view/4800",
+   "type": "html",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "th-customs",
+   "economy": "Tayland",
+   "name": "Thai Customs – Haberler",
+   "url": "https://www.customs.go.th/list_strc_simple_neted.php?ini_content=news&lang=en",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "th-dft",
+   "economy": "Tayland",
+   "name": "Department of Foreign Trade",
+   "url": "https://www.dft.go.th/en",
+   "type": "html",
+   "lang": "en",
+   "limited": "Site 503 dönüyor (bakım/erişim engeli)."
+  },
+  {
+   "id": "ph-tc",
+   "economy": "Filipinler",
+   "name": "Tariff Commission",
+   "url": "https://tariffcommission.gov.ph/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "ph-boc",
+   "economy": "Filipinler",
+   "name": "Bureau of Customs (coğrafi engel olabilir)",
+   "url": "https://customs.gov.ph/",
+   "type": "html",
+   "lang": "en",
+   "limited": "Filipinler dışından erişim engelli (403)."
+  },
+  {
+   "id": "jp-customs",
+   "economy": "Japonya",
+   "name": "Japan Customs – Yenilikler",
+   "url": "https://www.customs.go.jp/news/index.htm",
+   "type": "html",
+   "lang": "ja"
+  },
+  {
+   "id": "jp-meti",
+   "economy": "Japonya",
+   "name": "METI – Ticaret politikası haberleri",
+   "url": "https://www.meti.go.jp/english/press/index.html",
+   "type": "html",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "cn-gacc",
+   "economy": "Çin",
+   "name": "GACC (Gümrük Genel İdaresi) – Duyurular",
+   "url": "https://www.customs.gov.cn/customs/302249/302266/index.html",
+   "type": "html",
+   "lang": "zh",
+   "limited": "Sunucunun SSL sertifika zinciri eksik olabilir."
+  },
+  {
+   "id": "cn-tariff-comm",
+   "economy": "Çin",
+   "name": "Danıştay Gümrük Tarife Komisyonu (Maliye Bak.)",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/",
+   "type": "html",
+   "lang": "zh"
+  },
+  {
+   "id": "cn-mofcom",
+   "economy": "Çin",
+   "name": "MOFCOM – Ticaret çareleri duyuruları",
+   "url": "https://www.mofcom.gov.cn/zcfb/index.html",
+   "type": "html",
+   "lang": "zh"
+  },
+  {
+   "id": "kr-kcs",
+   "economy": "Güney Kore",
+   "name": "Korea Customs Service – Haberler",
+   "url": "https://www.customs.go.kr/english/na/ntt/selectNttList.do?mi=8051&bbsId=1362",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "kr-ktc",
+   "economy": "Güney Kore",
+   "name": "Korea Trade Commission",
+   "url": "https://www.ktc.go.kr/",
+   "type": "html",
+   "lang": "ko",
+   "limited": "Kore dışından bağlantı sıfırlanıyor."
+  },
+  {
+   "id": "in-cbic",
+   "economy": "Hindistan",
+   "name": "CBIC – Gümrük bildirimleri (tarife)",
+   "url": "https://taxinformation.cbic.gov.in/",
+   "type": "html",
+   "lang": "en",
+   "limited": "Sunucunun SSL sertifika zinciri eksik; güvenli doğrulama yapılamıyor."
+  },
+  {
+   "id": "in-dgtr",
+   "economy": "Hindistan",
+   "name": "DGTR – Soruşturmalar",
+   "url": "https://www.dgtr.gov.in/en",
+   "type": "html",
+   "lang": "en",
+   "limited": "Site HTTPS isteğini düz HTTP'ye yönlendiriyor; proxy yalnızca HTTPS geçiriyor."
+  },
+  {
+   "id": "in-dgft",
+   "economy": "Hindistan",
+   "name": "DGFT – Bildirimler",
+   "url": "https://www.dgft.gov.in/CP/?opt=notification",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "in-pib-fin",
+   "economy": "Hindistan",
+   "name": "PIB – Maliye Bakanlığı basın",
+   "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+   "type": "rss",
+   "lang": "en",
+   "filter": true
+  },
+  {
+   "id": "id-bc",
+   "economy": "Endonezya",
+   "name": "Bea Cukai – Haberler",
+   "url": "https://www.beacukai.go.id/",
+   "type": "html",
+   "lang": "id"
+  },
+  {
+   "id": "id-jdih",
+   "economy": "Endonezya",
+   "name": "Kemenkeu JDIH – PMK düzenlemeleri",
+   "url": "https://jdih.kemenkeu.go.id/",
+   "type": "html",
+   "lang": "id",
+   "filter": true
+  },
+  {
+   "id": "id-kadi",
+   "economy": "Endonezya",
+   "name": "KADI (Anti-damping Komitesi)",
+   "url": "https://kadi.kemendag.go.id/",
+   "type": "html",
+   "lang": "id"
+  },
+  {
+   "id": "bn-mofe",
+   "economy": "Brunei",
+   "name": "Kraliyet Gümrük ve Tüketim Vergileri Dairesi",
+   "url": "https://www.customs.gov.bn/",
+   "type": "html",
+   "lang": "en"
+  },
+  {
+   "id": "vn-customs",
+   "economy": "Vietnam",
+   "name": "Vietnam Gümrüğü (coğrafi engel olabilir)",
+   "url": "https://www.customs.gov.vn/",
+   "type": "html",
+   "lang": "vi",
+   "limited": "Vietnam dışından bağlantı sıfırlanıyor (coğrafi engel)."
+  },
+  {
+   "id": "vn-trav",
+   "economy": "Vietnam",
+   "name": "Ticaret Çareleri Dairesi (MOIT)",
+   "url": "https://trav.gov.vn/",
+   "type": "html",
+   "lang": "vi"
+  },
+  {
+   "id": "kh-gdce",
+   "economy": "Kamboçya",
+   "name": "GDCE (yalnızca JS – erişim sınırlı)",
+   "url": "https://www.customs.gov.kh/",
+   "type": "html",
+   "lang": "km",
+   "limited": "İçerik yalnızca JavaScript/API ile yükleniyor."
+  },
+  {
+   "id": "mm-customs",
+   "economy": "Myanmar",
+   "name": "Myanmar Customs Department",
+   "url": "https://www.customs.gov.mm/",
+   "type": "html",
+   "lang": "my"
+  }
+ ]
+}
